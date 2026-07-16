@@ -1,0 +1,1 @@
+{"compilerOptions":{"strict":true,"jsx":"react-native","moduleResolution":"node","allowSyntheticDefaultImports":true,"skipLibCheck":true,"resolveJsonModule":true},"include":["app/**/*.ts","app/**/*.tsx","components/**/*.ts","components/**/*.tsx","constants/**/*.ts","hooks/**/*.ts","services/**/*.ts","types/**/*.ts"]}
